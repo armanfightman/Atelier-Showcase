@@ -11,9 +11,9 @@
 
 ## Время света
 
-[![Смотреть запись работы в Atelier. От выбора макета до восьми карточек, 34 секунды](assets/light/film.png)](https://raw.githubusercontent.com/armanfightman/Atelier-Showcase/main/assets/light/atelier-live.mp4)
+[![Смотреть запись работы в Atelier. От выбора макета до восьми карточек, 34 секунды](assets/light/film.png)](assets/light/README.md#запись-работы)
 
-[Открыть видео на GitHub](assets/light/atelier-live.mp4) · 34 секунды · Без звука
+[Смотреть на GitHub](assets/light/README.md#запись-работы) · [Скачать MP4](https://raw.githubusercontent.com/armanfightman/Atelier-Showcase/main/assets/light/atelier-live.mp4) · 34 секунды · Без звука
 
 В записи окна Atelier видно, как выбрать «Гранатовый выпуск», открыть слои, изменить заголовок и отменить правку. Затем можно пролистать серию и скрыть панели, чтобы рассмотреть последнюю карточку. В финале показаны восемь PNG из отдельного экспорта через CLI.
 
