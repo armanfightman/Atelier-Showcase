@@ -1,7 +1,7 @@
 ![Atelier — редактор карточек и каруселей для Mac](assets/light/atelier.png)
 
 <p align="center">
-  <strong><a href="https://github.com/armanfightman/Atelier-Showcase/raw/refs/heads/main/assets/light/atelier-1.mp4">Смотреть ролик · 34 секунды</a></strong>
+  <strong><a href="https://raw.githubusercontent.com/armanfightman/Atelier-Showcase/main/assets/light/atelier-1.mp4">Смотреть ролик · 34 секунды</a></strong>
   &nbsp; · &nbsp; <a href="assets/light/README.md">Восемь карточек</a>
   &nbsp; · &nbsp; <a href="docs/architecture.md">Архитектура</a>
   &nbsp; · &nbsp; <a href="docs/verification.md">Проверки</a>
